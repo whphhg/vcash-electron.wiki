@@ -1,1 +1,1 @@
-Welcome to the vcash-electron wiki!
+![Vcash](https://raw.githubusercontent.com/whphhg/vcash-electron/master/src/assets/images/logoRed.png)
