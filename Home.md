@@ -1,1 +1,1 @@
-![Vcash](https://raw.githubusercontent.com/whphhg/vcash-electron/master/src/assets/images/logoRed.png)
+[[https://raw.githubusercontent.com/whphhg/vcash-electron/master/src/assets/images/logoRed.png|align=center]]
